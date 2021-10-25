@@ -6,7 +6,7 @@
 
 ### 📚 데일리 스크럼
 <details>
-<summary>week 1</summary>
+<summary>🕛 week 1</summary>
 <div markdown="1">
 
 - [10월 25일](https://github.com/boostcampwm-2021/WEB17/wiki/2021%EB%85%84-10%EC%9B%94-25%EC%9D%BC-%EC%9B%94)
