@@ -6,5 +6,5 @@
 |김경식|김한빈|이수민|최인규|
 
 ## 주제
-### 라이어게임
-- [룰 설명 보기](https://m.blog.naver.com/madidaacc/221963552615)
+### 웹으로 즐기는 라이어게임
+- [라이어게임 룰 설명 보기](https://m.blog.naver.com/madidaacc/221963552615)
