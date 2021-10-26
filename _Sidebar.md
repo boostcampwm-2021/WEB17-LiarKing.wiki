@@ -4,7 +4,7 @@
 ### [📈 백로그](https://docs.google.com/spreadsheets/d/1cC2TxJ4erFBsuq4bkKqv3V4KO6FwedPEPYoUufhIlGM/edit#gid=0)
 ### [🎨 디자인](https://www.figma.com/file/L87pZSl2LScAcMvAz7hrgX/Web17-%EB%B2%84%EC%8A%A4%EC%97%86%EB%8A%94%ED%8C%80?node-id=0%3A1)
 ### [💻 개발환경](https://github.com/boostcampwm-2021/WEB17/wiki/%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD)
-### 📔 데일리 스크럼
+### 📝 데일리 스크럼
 <details>
 <summary>🕛 week 1</summary>
 <div markdown="1">
