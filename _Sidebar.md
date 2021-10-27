@@ -16,5 +16,5 @@
 </div>
 </details>
 
-### 멘토링
+### 👨‍🏫 멘토링
 - [1차 멘토링](https://github.com/boostcampwm-2021/WEB17/wiki/10%EC%9B%94-27%EC%9D%BC-%EB%A9%98%ED%86%A0%EB%A7%81)
