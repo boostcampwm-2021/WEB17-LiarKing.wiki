@@ -12,10 +12,10 @@
 <summary>🕛 week 1</summary>
 <div markdown="1">
 
-- [10월 25일](https://github.com/boostcampwm-2021/WEB17/wiki/2021%EB%85%84-10%EC%9B%94-25%EC%9D%BC-%EC%9B%94)
-- [10월 26일](https://github.com/boostcampwm-2021/WEB17/wiki/2021%EB%85%84-10%EC%9B%94-26%EC%9D%BC-%ED%99%94)
-- [10월 27일](https://github.com/boostcampwm-2021/WEB17/wiki/2021%EB%85%84-10%EC%9B%94-27%EC%9D%BC-%ED%99%94)
-- [10월 28일](https://github.com/boostcampwm-2021/WEB17/wiki/2021%EB%85%84-10%EC%9B%94-28%EC%9D%BC-%EB%AA%A9)
+- [10월 25일](https://github.com/boostcampwm-2021/WEB17-LiarKing/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-Day1)
+- [10월 26일](https://github.com/boostcampwm-2021/WEB17-LiarKing/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-Day2)
+- [10월 27일](https://github.com/boostcampwm-2021/WEB17-LiarKing/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-Day3)
+- [10월 28일](https://github.com/boostcampwm-2021/WEB17-LiarKing/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-Day4)
 - [10월 29일](https://github.com/boostcampwm-2021/WEB17-LiarKing/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-Day5)
 
 </div>
