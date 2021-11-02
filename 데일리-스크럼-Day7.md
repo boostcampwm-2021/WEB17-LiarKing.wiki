@@ -26,3 +26,4 @@
 - 브랜치 전략 평가, merge or rebase
 - form tag로 응답받는 법 (fetch, XHR 객체를 꼭 사용해야 하는지)
 - 로그인 시 id, pw를 post요청으로 body에 넣는게 좋을지
+- 도커 사용해보는거 어떻게 생각하시는지
