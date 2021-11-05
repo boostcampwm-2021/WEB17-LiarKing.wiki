@@ -45,7 +45,7 @@
 ### 📒 주간 회고록
 - [10월 29일 금](https://github.com/boostcampwm-2021/WEB17-LiarKing/wiki/%ED%9A%8C%EA%B3%A0%EB%A1%9D-1%EC%A3%BC%EC%B0%A8)
 
-### 피어세션
+### 👩‍👩‍👦‍👦 피어세션
 - [11월 5일 금](https://github.com/boostcampwm-2021/WEB17-LiarKing/wiki/J08-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-2%EC%A3%BC%EC%B0%A8)
 
 ### ✍️ 스터디 공유
