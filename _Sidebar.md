@@ -52,6 +52,7 @@
 ### 👨‍🏫 멘토링
 - [10월 27일 수](https://github.com/boostcampwm-2021/WEB17-LiarKing/wiki/%F0%9F%91%A8%E2%80%8D%F0%9F%8F%AB-%EB%A9%98%ED%86%A0%EB%A7%81-1%EC%B0%A8-10%EC%9B%94-27%EC%9D%BC)
 - [11월 2일 화](https://github.com/boostcampwm-2021/WEB17-LiarKing/wiki/2%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81-11%EC%9B%94-2%EC%9D%BC)
+- [11월 9일 화](https://github.com/boostcampwm-2021/WEB17-LiarKing/wiki/2%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81-11%EC%9B%94-9%EC%9D%BC)
 
 ### 📒 주간 회고록
 - [10월 29일 금](https://github.com/boostcampwm-2021/WEB17-LiarKing/wiki/%ED%9A%8C%EA%B3%A0%EB%A1%9D-1%EC%A3%BC%EC%B0%A8)
