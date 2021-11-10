@@ -41,6 +41,7 @@
 <div markdown="1">
 
 - [11월 9일](https://github.com/boostcampwm-2021/WEB17-LiarKing/wiki/2021%EB%85%84-11%EC%9B%94-9%EC%9D%BC-WEB17-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [11월 10일](https://github.com/boostcampwm-2021/WEB17-LiarKing/wiki/%23%23-11%EC%9B%94-10%EC%9D%BC-WEB17-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 </div>
 </details>
