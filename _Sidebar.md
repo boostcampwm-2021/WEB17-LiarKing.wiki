@@ -5,7 +5,7 @@
 - [🏳️ 컨벤션](https://github.com/boostcampwm-2021/WEB17-LiarKing/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [📈 백로그](https://docs.google.com/spreadsheets/d/1cC2TxJ4erFBsuq4bkKqv3V4KO6FwedPEPYoUufhIlGM/edit#gid=0)
 - [🎨 디자인](https://www.figma.com/file/L87pZSl2LScAcMvAz7hrgX/Web17-%EB%B2%84%EC%8A%A4%EC%97%86%EB%8A%94%ED%8C%80?node-id=0%3A1)
-- [🛠️ 기술스택](https://github.com/boostcampwm-2021/WEB17/wiki/%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD)
+- [🛠️ 기술스택](https://github.com/boostcampwm-2021/WEB17-LiarKing/wiki/Tech-Stack)
 - [📑 기획서](https://github.com/boostcampwm-2021/WEB17/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D%EC%84%9C)
 - [📩 api 명세 (POSTMAN)](https://documenter.getpostman.com/view/18161030/UVBznpnL)
 - [💾 api/socket 명세 (구글 시트)](https://docs.google.com/spreadsheets/d/1chXj4nxNpR0ixQQptPynn0U-j0YTff6hKcpEC-_AO-U/edit#gid=0)
