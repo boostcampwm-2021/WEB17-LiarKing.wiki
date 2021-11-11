@@ -61,7 +61,7 @@
 - [[2주차] 11월 5일 금](https://github.com/boostcampwm-2021/WEB17-LiarKing/wiki/%ED%9A%8C%EA%B3%A0%EB%A1%9D-2%EC%A3%BC%EC%B0%A8)
 
 ### 👨‍👩‍👧‍👦 피어세션
-- [[1주차] 11월 5일 금](https://github.com/boostcampwm-2021/WEB17-LiarKing/wiki/J08-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-2%EC%A3%BC%EC%B0%A8)
+- [[2주차] 11월 5일 금](https://github.com/boostcampwm-2021/WEB17-LiarKing/wiki/J08-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-2%EC%A3%BC%EC%B0%A8)
 
 ### ✍️ 스터디 공유
 - [노션](https://diligent-yak-42a.notion.site/J17-e6a96c803671471aad45473f83f1468b)
