@@ -12,7 +12,7 @@
 
 ### 📝 데일리 스크럼
 <details>
-<summary>🕛 week 1</summary>
+<summary>week 1</summary>
 <div markdown="1">
 
 - [10월 25일](https://github.com/boostcampwm-2021/WEB17-LiarKing/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-Day1)
@@ -25,7 +25,7 @@
 </details>
 
 <details>
-<summary>🕑 week 2</summary>
+<summary>week 2</summary>
 <div markdown="1">
 
 - [11월 1일](https://github.com/boostcampwm-2021/WEB17-LiarKing/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-Day6)
@@ -37,7 +37,7 @@
 </details>
 
 <details>
-<summary>🕓 week 3</summary>
+<summary>week 3</summary>
 <div markdown="1">
 
 - [11월 9일](https://github.com/boostcampwm-2021/WEB17-LiarKing/wiki/2021%EB%85%84-11%EC%9B%94-9%EC%9D%BC-WEB17-%EC%8A%A4%ED%81%AC%EB%9F%BC)
