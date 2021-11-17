@@ -54,6 +54,7 @@
 
 - [11월 15일](https://github.com/boostcampwm-2021/WEB17-LiarKing/wiki/2021%EB%85%84-11%EC%9B%94-15%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [11월 16일](https://github.com/boostcampwm-2021/WEB17-LiarKing/wiki/21.11.16-%ED%99%94-WEB17-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [11월 17일](https://github.com/boostcampwm-2021/WEB17-LiarKing/wiki/21.11.17-%EC%88%98-WEB17-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 </div>
 </details>
