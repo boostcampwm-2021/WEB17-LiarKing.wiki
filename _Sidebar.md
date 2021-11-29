@@ -1,6 +1,6 @@
 ## 버스없는팀
 
-### [🚀 프로젝트](https://github.com/boostcampwm-2021/WEB17-LiarKing/wiki/%EB%B2%84%EC%8A%A4%EC%97%86%EB%8A%94%ED%8C%80) 
+### 🚀 프로젝트
 - [개요](https://github.com/boostcampwm-2021/WEB17-LiarKing/wiki/%EB%B2%84%EC%8A%A4%EC%97%86%EB%8A%94%ED%8C%80) 
 
 ### 📝 데일리 스크럼
