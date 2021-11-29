@@ -11,3 +11,6 @@
 - Recoil은 페이스북에서 개발, 러닝커브가 낮음
 - Context API의 한계, 하위 컴포넌트의 재렌더링 문제
 - Redux는 무겁고 중앙 집중식 상태관리는 게임 주제와는 어울리지 않는다 생각
+
+
+![아키텍쳐](https://user-images.githubusercontent.com/15135565/143819015-0b583828-c891-4fd7-98ed-e8e259586054.PNG)
