@@ -83,18 +83,11 @@
 
 
 ### 🎯 주간 스프린트
-<details>
-<summary>스프린트</summary>
-<div markdown="1">
-
 - [[2주차] 11월 1일 월](https://github.com/boostcampwm-2021/WEB17-LiarKing/wiki/%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98-2%EC%A3%BC%EC%B0%A8)
 - [[3주차] 11월 8일 월](https://github.com/boostcampwm-2021/WEB17-LiarKing/wiki/%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98-3%EC%A3%BC%EC%B0%A8)
 - [[4주차] 11월 15일 월](https://github.com/boostcampwm-2021/WEB17-LiarKing/wiki/%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98-4%EC%A3%BC%EC%B0%A8)
 - [[5주차] 11월 22일 월](https://github.com/boostcampwm-2021/WEB17-LiarKing/wiki/%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98-5%EC%A3%BC%EC%B0%A8)
 - [[6주차] 11월 29일 월](https://github.com/boostcampwm-2021/WEB17-LiarKing/wiki/%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98-6%EC%A3%BC%EC%B0%A8)
-
-</div>
-</details>
 
 
 ### 👨‍🏫 멘토링
