@@ -89,6 +89,7 @@
 - [[3주차] 11월 9일 화](https://github.com/boostcampwm-2021/WEB17-LiarKing/wiki/3%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81-11%EC%9B%94-9%EC%9D%BC)
 - [[4주차] 11월 16일 화](https://github.com/boostcampwm-2021/WEB17-LiarKing/wiki/4%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81-11%EC%9B%94-16%EC%9D%BC)
 - [[5주차] 11월 22일 월](https://github.com/boostcampwm-2021/WEB17-LiarKing/wiki/%5B5%EC%A3%BC%EC%B0%A8%5D-11%EC%9B%94-22%EC%9D%BC-%EC%9B%94)
+- [[6주차] 11월 30일 화](https://github.com/boostcampwm-2021/WEB17-LiarKing/wiki/%5B6%EC%A3%BC%EC%B0%A8%5D-11%EC%9B%94-30%EC%9D%BC-%ED%99%94)
 
 ### 📒 주간 회고록
 - [[1주차] 10월 29일 금](https://github.com/boostcampwm-2021/WEB17-LiarKing/wiki/%ED%9A%8C%EA%B3%A0%EB%A1%9D-1%EC%A3%BC%EC%B0%A8)
